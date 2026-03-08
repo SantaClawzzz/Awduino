@@ -1,0 +1,20 @@
+Added Component: Designator=TP3(Testpoint 0.8mm)
+Added Component: Designator=TP4(Testpoint 0.8mm)
+Added Component: Designator=TP5(Testpoint 0.8mm)
+Added Component: Designator=TP6(Testpoint 0.8mm)
+Added Pin To Net: NetName=NetTP3_1 Pin=TP3-1
+Added Pin To Net: NetName=NetTP3_1 Pin=U1-19
+Added Net: Name=NetTP3_1
+Added Pin To Net: NetName=NetTP4_1 Pin=TP4-1
+Added Pin To Net: NetName=NetTP4_1 Pin=U1-22
+Added Net: Name=NetTP4_1
+Added Pin To Net: NetName=NetTP5_1 Pin=TP5-1
+Added Pin To Net: NetName=NetTP5_1 Pin=U1-32
+Added Net: Name=NetTP5_1
+Added Pin To Net: NetName=NetTP6_1 Pin=TP6-1
+Added Pin To Net: NetName=NetTP6_1 Pin=U1-1
+Added Net: Name=NetTP6_1
+Added Member To Class: ClassName=MCU Member=Component TP3 Testpoint 0.8mm
+Added Member To Class: ClassName=MCU Member=Component TP4 Testpoint 0.8mm
+Added Member To Class: ClassName=MCU Member=Component TP5 Testpoint 0.8mm
+Added Member To Class: ClassName=MCU Member=Component TP6 Testpoint 0.8mm

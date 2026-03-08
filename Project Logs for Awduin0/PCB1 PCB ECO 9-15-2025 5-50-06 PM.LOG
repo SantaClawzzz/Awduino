@@ -1,0 +1,6 @@
+Added Component: Designator=TP1(Testpoint 0.8mm)
+Added Component: Designator=TP2(Testpoint 0.8mm)
+Added Pin To Net: NetName=NetTP1_1 Pin=TP1-1
+Added Pin To Net: NetName=NetTP2_1 Pin=TP2-1
+Added Member To Class: ClassName=MCU Member=Component TP1 Testpoint 0.8mm
+Added Member To Class: ClassName=MCU Member=Component TP2 Testpoint 0.8mm

@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=NetC7_2 Pin=Xtal1-2
+Removed Pin From Net: NetName=NetC8_2 Pin=Xtal1-4
+Change Component DesignItemId : Designator=Xtal1 Old DesignItemId=CMP-ROOT-01254-1 New DesignItemId=CMP-ROOT-01254-2
+Change Component Footprint: Designator=Xtal1 Old Footprint=FP-ABM11-MFG New Footprint=FP-ABM11-MFG
+Change Managed Component Library Link : Designator=Xtal1 Old VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D New VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D Old ItemGUID=27854aeb-a7a3-4365-a664-0d4c79cd9220 New ItemGUID=27854aeb-a7a3-4365-a664-0d4c79cd9220 Old RevisionGUID=170fd585-d474-4669-aadf-b409a15c1f69 New RevisionGUID=620332b1-e33c-4a77-be4b-787dc740b06a
+Added Pin To Net: NetName=NetC7_2 Pin=U1-7
+Added Pin To Net: NetName=NetC8_2 Pin=U1-8
+Added Pin To Net: NetName=NetC7_2 Pin=Xtal1-1
+Added Pin To Net: NetName=GND Pin=Xtal1-2
+Added Pin To Net: NetName=NetC8_2 Pin=Xtal1-3
+Added Pin To Net: NetName=GND Pin=Xtal1-4

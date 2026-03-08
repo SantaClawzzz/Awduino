@@ -1,0 +1,3 @@
+Change Component DesignItemId : Designator=Xtal1 Old DesignItemId=CMP-ROOT-01254-2 New DesignItemId=CMP-ROOT-01254-3
+Change Component Footprint: Designator=Xtal1 Old Footprint=FP-ABM11-MFG New Footprint=FP-ABM11-MFG
+Change Managed Component Library Link : Designator=Xtal1 Old VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D New VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D Old ItemGUID=27854aeb-a7a3-4365-a664-0d4c79cd9220 New ItemGUID=27854aeb-a7a3-4365-a664-0d4c79cd9220 Old RevisionGUID=620332b1-e33c-4a77-be4b-787dc740b06a New RevisionGUID=2ba6f61f-adae-4e4d-9d4c-c9d48bcccf76
