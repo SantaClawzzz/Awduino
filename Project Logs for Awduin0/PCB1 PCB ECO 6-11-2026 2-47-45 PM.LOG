@@ -1,0 +1,3 @@
+Change Component DesignItemId : Designator=P5 Old DesignItemId=CMP-001-1886-1 New DesignItemId=CMP-001-1886-2
+Change Component Footprint: Designator=P5 Old Footprint=1001-011-01101 New Footprint=1001-011-01101
+Change Managed Component Library Link : Designator=P5 Old VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D New VaultGUID=149AB3FE-7166-46E8-BF6C-F7A47B5F1A6D Old ItemGUID=01efa959-51bb-42ee-80be-2f4c9158ffbd New ItemGUID=01efa959-51bb-42ee-80be-2f4c9158ffbd Old RevisionGUID=0b46d524-1338-486d-b34c-0680d3891ce8 New RevisionGUID=e4bb790d-bd8e-457d-a916-10a4ce98d529
