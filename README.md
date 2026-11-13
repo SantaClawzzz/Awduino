@@ -8,3 +8,5 @@ It has a few GPIOs, I2C and other peripherals that the ATMega328p-AU provides. a
 One idea was that you also have a USB-C on the other end for more accessability.
 
 Either way needs work, as well as the README and documentation and mechanical side.
+
+![image](v0.png)
